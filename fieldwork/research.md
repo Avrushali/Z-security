@@ -106,13 +106,13 @@ Access to society vehicle registration records:
 Available.
 
 Security personnel interview:
-Pending.
-
-Actual user feedback:
-Pending.
+3 Things They Said
+1. During peak morning or evening hours, looking up vehicle details or typing long codes manually slows down the line when multiple cars wait at the gate.
+2. Visitors sometimes arrive with an expired or cancelled pass, or the vehicle number at the gate does not match what was expected.
+3. Guards often need a quick way to check whether a scan was allowed or denied and why without digging through separate logs.
 
 Data validation:
-Pending.
+Completed — 27 scan entries exported to `data.csv`
 
 ## 10. Research Conclusion
 
