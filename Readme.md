@@ -100,3 +100,6 @@ Project initialization and problem research.
 
 Arihant Aaradhya Phase 1, Maharashtra, India.
 
+
+## 3-Minute Walkthrough Video
+- Recording Link: https://drive.google.com/file/d/1da4A_YjIsGO_5ugwTImgvmcmyyqNLIim/view?usp=sharing
